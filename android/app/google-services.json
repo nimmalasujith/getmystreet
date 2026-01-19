@@ -1,0 +1,83 @@
+{
+  "project_info": {
+    "project_number": "58724944214",
+    "firebase_url": "https://getmystreet-default-rtdb.firebaseio.com",
+    "project_id": "getmystreet",
+    "storage_bucket": "getmystreet.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:58724944214:android:48fae51853f470e9adeef7",
+        "android_client_info": {
+          "package_name": "com.getmystreet.getmystreet"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "58724944214-0hgla9h0ot6funlg0e38a1e3a29g4e71.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApcsOC0Dh6fmTxvECIRep7-ObfrLMAn60"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "58724944214-0hgla9h0ot6funlg0e38a1e3a29g4e71.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "58724944214-0hfjdkehpuvc75042tta5pakfju9bfdj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.getmystreet.getmystreet"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:58724944214:android:45c6d360bd2596b7adeef7",
+        "android_client_info": {
+          "package_name": "com.getmystreet.partner.getmystreet_partner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "58724944214-0hgla9h0ot6funlg0e38a1e3a29g4e71.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApcsOC0Dh6fmTxvECIRep7-ObfrLMAn60"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "58724944214-0hgla9h0ot6funlg0e38a1e3a29g4e71.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "58724944214-0hfjdkehpuvc75042tta5pakfju9bfdj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.getmystreet.getmystreet"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

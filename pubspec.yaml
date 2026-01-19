@@ -1,0 +1,68 @@
+name: getmystreet
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons:
+
+  firebase_core:
+  firebase_messaging:
+  cloud_firestore:
+  firebase_storage:
+  firebase_auth:
+  firebase_vertexai:
+  file_picker:
+  cached_network_image:
+
+  font_awesome_flutter:
+  fluttertoast:
+  path_provider:
+  mailer:
+  shared_preferences:
+  intl_phone_field:
+  lucide_icons:
+  geocoding:
+  google_sign_in:
+  geolocator:
+  geoflutterfire_plus:
+  google_maps_flutter:
+  permission_handler:
+  image_picker:
+  video_player:
+
+  mobile_scanner:
+  uuid:
+  provider:
+  location:
+
+  flutter_local_notifications:
+  http:
+
+  camera:
+  google_mlkit_face_detection:
+  google_mlkit_commons: #
+
+  cloud_firestore_platform_interface:
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+    - assets/ac & appliance repair/
+    - assets/Cleaning & Pest Control/
+

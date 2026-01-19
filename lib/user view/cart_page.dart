@@ -19,7 +19,8 @@ class CartPage extends StatelessWidget {
     required BuildContext context,
     required String shopId,
     required List<CartItem> shopItems,
-  }) async {
+  }) async
+  {
     final db = FirebaseFirestore.instance;
 
     /// -----------------------------
@@ -60,9 +61,9 @@ class CartPage extends StatelessWidget {
     /// -----------------------------
     /// This MUST match your Firestore structure
     final regionRef = db
-        .collection("India")
-        .doc("Telangana")
-        .collection("Rangareddy")
+        .collection("regions")
+        .doc("India")
+        .collection("Telangana")
         .doc("Hyderabad");
 
     final shopRef = regionRef.collection("shops").doc(shopId);
@@ -82,7 +83,7 @@ class CartPage extends StatelessWidget {
     /// -----------------------------
     /// 5️⃣ CREATE ORDER
     /// -----------------------------
-    final orderId = shopRef.collection("orders").doc().id;
+    final orderId = shopRef.collection("orders_placed").doc().id;
 
     final order = OrderModel(
       orderId: orderId,
@@ -122,7 +123,7 @@ class CartPage extends StatelessWidget {
     final batch = db.batch();
 
     // Save order
-    final orderRef = shopRef.collection("orders").doc(orderId);
+    final orderRef = shopRef.collection("orders_placed").doc(orderId);
     batch.set(orderRef, order.toJson());
 
     // Clear cart items for this shop

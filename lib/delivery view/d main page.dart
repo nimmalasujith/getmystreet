@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:getmystreet/shop%20view/pages/so%20settings%20page/settings_page.dart';
 import 'package:getmystreet/shop%20view/pages/shops/shop%20owner%20homepage.dart';
 import 'package:getmystreet/shop%20view/services/owner_service.dart';
+import 'package:google_maps_flutter/google_maps_flutter.dart';
 import 'package:lucide_icons/lucide_icons.dart';
 
 
@@ -160,7 +161,7 @@ class _DMainPageState extends State<DMainPage> {
           IndexedStack(
             index: currentPageIndex,
             children:  [
-              DeliveryPartnerHome(partnerId: 'ZlYEGF5ngXdal0Y3Qcim47qjpJW2', servingPincodes: ["500081"],)
+              DeliveryPartnerHome(partnerId: 'ZlYEGF5ngXdal0Y3Qcim47qjpJW2', currentLocation: LatLng(17.4551969, 78.3883182),)
             ],
           ),
 

@@ -149,8 +149,8 @@ int currentPageIndex = 0;
     }
 
     if (_currentShop == null) {
-      return const Scaffold(
-        body: Center(child: Text("No shop available")),
+      return  Scaffold(
+        body: Center(child: InkWell(child: Text("No shop available"),onTap: () async {await _showShopPicker();},)),
       );
     }
 

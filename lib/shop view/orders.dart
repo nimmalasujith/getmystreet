@@ -47,6 +47,8 @@ class _OwnerOrdersPageState extends State<OwnerOrdersPage>
   // ---------------- STREAM ----------------
 
   Stream<List<OrderModel>> _ordersStream(String collection) {
+    print(collection);
+    print(">>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>");
     return widget.shopRef
         .collection(collection)
         .orderBy("timestamps.placedAt", descending: true)

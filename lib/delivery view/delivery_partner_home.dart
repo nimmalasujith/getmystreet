@@ -268,6 +268,7 @@ class _DeliveryPartnerHomeState extends State<DeliveryPartnerHome> {
                   hintText: "Enter value",
                   border: OutlineInputBorder(),
                 ),
+
                 onChanged: (v) => _filterValue = v,
               ),
             ),
